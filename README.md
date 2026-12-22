@@ -1,60 +1,6 @@
 <div align="center">
-<div style="text-align: center;">
-    <img src="./assets/matanyone_logo.png" alt="MatAnyone Logo" style="height: 52px;">
-    <h2>Stable Video Matting with Consistent Memory Propagation</h2>
-</div>
-
-<div>
-    <a href='https://pq-yang.github.io/' target='_blank'>Peiqing Yang</a><sup>1</sup>&emsp;
-    <a href='https://shangchenzhou.com/' target='_blank'>Shangchen Zhou</a><sup>1</sup>&emsp;
-    <a href="https://zjx0101.github.io/" target='_blank'>Jixin Zhao</a><sup>1</sup>&emsp;
-    <a href="https://scholar.google.com.sg/citations?user=fMXnSGMAAAAJ&hl=en/" target='_blank'>Qingyi Tao</a><sup>2</sup>&emsp;
-    <a href='https://www.mmlab-ntu.com/person/ccloy/' target='_blank'>Chen Change Loy</a><sup>1</sup>
-</div>
-<div>
-    <sup>1</sup>S-Lab, Nanyang Technological University&emsp; 
-    <sup>2</sup>SenseTime Research, Singapore&emsp; 
-</div>
 
 
-<div>
-    <h4 align="center">
-        <a href="https://pq-yang.github.io/projects/MatAnyone/" target='_blank'>
-        <img src="https://img.shields.io/badge/🤡-Project%20Page-blue">
-        </a>
-        <a href="https://arxiv.org/abs/2501.14677" target='_blank'>
-        <img src="https://img.shields.io/badge/arXiv-2501.14677-b31b1b.svg">
-        </a>
-        <a href="https://www.youtube.com/watch?v=oih0Zk-UW18" target='_blank'>
-        <img src="https://img.shields.io/badge/Demo%20Video-%23FF0000.svg?logo=YouTube&logoColor=white">
-        </a>
-        <a href="https://huggingface.co/spaces/PeiqingYang/MatAnyone" target='_blank'>
-        <img src="https://img.shields.io/badge/Demo-%F0%9F%A4%97%20Hugging%20Face-blue">
-        </a>
-        <img src="https://api.infinitescript.com/badgen/count?name=sczhou/MatAnyone&ltext=Visitors&color=3977dd">
-    </h4>
-</div>
-
-<strong>MatAnyone is a practical human video matting framework supporting target assignment, with stable performance in both semantics of core regions and fine-grained boundary details.</strong>
-
-<div style="width: 100%; text-align: center; margin:auto;">
-    <img style="width:100%" src="assets/teaser.jpg">
-</div>
-
-:movie_camera: For more visual results, go checkout our <a href="https://pq-yang.github.io/projects/MatAnyone/" target="_blank">project page</a>
-
----
-</div>
-
-## 🚀 Please check out our new release on [MatAnyone 2](https://github.com/pq-yang/MatAnyone2)
-
-## 📮 Update
-- [2026.03] Release training codes ([TRAIN.md](https://github.com/pq-yang/MatAnyone/blob/main/doc/TRAIN.md)).
-- [2025.07] Update [Evaluation](https://github.com/pq-yang/MatAnyone?tab=readme-ov-file#-evaluation) with scripts and instructions.
-- [2025.03] Release our evaluation benchmark - [YouTubeMatte](https://github.com/pq-yang/MatAnyone?tab=readme-ov-file#-evaluation).
-- [2025.03] Integrate MatAnyone with Hugging Face 🤗
-- [2025.02] Release inference codes and gradio demo.
-- [2025.02] This repo is created.
 
 ## 🔎 Overview
 ![overall_structure](assets/pipeline.jpg)
@@ -62,7 +8,7 @@
 ## 🔧 Installation
 1. Clone Repo
     ```bash
-    git clone https://github.com/pq-yang/MatAnyone
+    git clone https://github.com/thallesmitchell/RecorteVideo
     cd MatAnyone
     ```
 
@@ -227,18 +173,3 @@ Similarly, the quantitative results of VideoMatte in the paper could be reproduc
         }
    ```
 
-## 📝 License
-
-This project is licensed under <a rel="license" href="./LICENSE">NTU S-Lab License 1.0</a>. Redistribution and use should follow this license.
-
-## 👏 Acknowledgement
-
-This project is built upon [Cutie](https://github.com/hkchengrex/Cutie), with matting dataset files adapted from [RVM](https://github.com/PeterL1n/RobustVideoMatting). The interactive demo is adapted from [ProPainter](https://github.com/sczhou/ProPainter), leveraging segmentation capabilities from [Segment Anything Model](https://github.com/facebookresearch/segment-anything) and [Segment Anything Model 2](https://github.com/facebookresearch/sam2). Thanks for their awesome works!
-
----
-
-This study is supported under the RIE2020 Industry Alignment Fund – Industry Collaboration Projects (IAF-ICP) Funding Initiative, as well as cash and in-kind contribution from the industry partner(s).
-
-## 📧 Contact
-
-If you have any questions, please feel free to reach us at `peiqingyang99@outlook.com`. 
